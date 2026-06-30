@@ -1,0 +1,11 @@
+INVOICE
+No. Invoice: INV-3005
+Tanggal: 2026-06-16
+Vendor: CV Sumber Kertas Jaya
+NPWP: 123456
+PO Reference: PO-1002
+
+Item: Kertas A4 80gsm
+Qty: 200
+Harga Satuan: 45000
+Total: 9000000

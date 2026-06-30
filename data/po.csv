@@ -1,0 +1,6 @@
+po_number,vendor_id,item,qty,unit_price,po_date
+PO-1001,V-01,Laptop Lenovo ThinkPad,5,12500000,2026-06-01
+PO-1002,V-02,Kertas A4 80gsm,200,45000,2026-06-02
+PO-1003,V-01,Monitor 24 inch,10,1800000,2026-06-03
+PO-1004,V-03,Jasa Konsultasi IT,1,15000000,2026-06-04
+PO-1005,V-02,Toner Printer,30,350000,2026-06-05

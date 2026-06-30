@@ -1,0 +1,6 @@
+delivery_id,po_number,item,qty_received,delivery_date
+DN-2001,PO-1001,Laptop Lenovo ThinkPad,5,2026-06-10
+DN-2002,PO-1002,Kertas A4 80gsm,200,2026-06-09
+DN-2003,PO-1003,Monitor 24 inch,8,2026-06-12
+DN-2004,PO-1004,Jasa Konsultasi IT,1,2026-06-15
+DN-2005,PO-1005,Toner Printer,30,2026-06-11
